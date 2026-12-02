@@ -1,6 +1,8 @@
 # 霧燈紀行 · Mistlantern
 
-**[立即遊玩《霧燈紀行》](https://irons163.github.io/ro-like-survivors/)**，開啟瀏覽器即可用訪客身分玩單機。
+**[立即遊玩《霧燈紀行》](https://irons163.github.io/ro-like-survivors/)** · **[下載單機版 ZIP（v1.0.0）](https://github.com/irons163/ro-like-survivors/releases/download/v1.0.0/Mistlantern-Offline.zip)**
+
+開啟瀏覽器即可用訪客身分玩單機。
 
 ## 啟動
 
