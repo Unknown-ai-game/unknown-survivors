@@ -1,5 +1,7 @@
 # 霧燈紀行 · Mistlantern
 
+**[立即遊玩《霧燈紀行》](https://irons163.github.io/ro-like-survivors/)**，開啟瀏覽器即可用訪客身分玩單機。
+
 ## 啟動
 
 準備 Python 3。在 macOS 雙擊 `start-local.command`，啟動器會開啟瀏覽器。也可以在專案目錄執行下列指令。
