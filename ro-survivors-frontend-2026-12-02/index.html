@@ -1,7 +1,8 @@
 <!doctype html>
-<html lang="en" translate="no">
+<html lang="en" translate="no" data-mistlantern-mode="solo">
   <head>
     <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; worker-src 'self' blob:; form-action 'self'; object-src 'none'; base-uri 'self'" />
     <!-- el juego trae su propio inglés: el traductor del navegador rompía textos («+1 VIT» salía como «+1 years») -->
     <meta name="google" content="notranslate" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
@@ -10,8 +11,7 @@
     <meta name="theme-color" content="#194039" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Mistlantern · 霧燈紀行" />
-    <!-- con credenciales: en staging (contraseña de nginx) el navegador lo pedía sin ella y salía un 401 en la consola -->
-    <link rel="manifest" href="app-manifest.json" crossorigin="use-credentials" />
+    <link rel="manifest" href="app-manifest.json" />
     <!-- Google pide el favicon en un múltiplo de 48 px (el de 192) y mira también /favicon.ico -->
     <link rel="icon" type="image/png" sizes="192x192" href="app-icons/app-ro-192.png" />
     <link rel="icon" type="image/png" sizes="64x64" href="app-icons/favicon-ro-64.png" />
