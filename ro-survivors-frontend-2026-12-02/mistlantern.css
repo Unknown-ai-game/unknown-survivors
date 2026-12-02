@@ -1,0 +1,52 @@
+/* Mistlantern title and interface palette. */
+:root {
+  --ro-blue-1: #71978a;
+  --ro-blue-2: #2f635b;
+  --ro-blue-3: #194039;
+}
+#splash .sp-backdrop { background-image: url("./splash/mistlantern.jpg"); }
+#splash::before { background-image: url("./splash/mistlantern.jpg"); }
+#splash .sp-logo-name span {
+  color: #fff2ca;
+  font-size: clamp(36px, 6vw, 90px);
+  letter-spacing: .04em;
+  white-space: nowrap;
+  -webkit-text-stroke: 0;
+  text-shadow: 0 2px #795425, 0 6px 15px #071b21;
+  background: none;
+  -webkit-text-fill-color: currentColor;
+}
+#splash .sp-logo-name b {
+  background: #143834;
+  border-color: #c0965e;
+  color: #ffe5a6;
+  letter-spacing: .28em;
+  padding-inline: 1em;
+}
+#splash .sp-logo small { background: #143834; color: #fff3d5; }
+#splash .sp-card { border-color: #59796b; }
+#splash .ro-title {
+  background: linear-gradient(#3c7063, #183f3b);
+  color: #fff2cf;
+  text-shadow: 0 1px #12332c;
+}
+#splash #sp-parade, #splash #sp-parade-fly, #splash .sp-links, .sp-top-links { display: none; }
+#splash .sp-foot { color: #eff4e4; text-shadow: 0 1px 3px #0d2322; }
+#splash .sp-foot a { color: #f6dd9a; }
+#splash .sp-meta { background: #143834; border-color: #59796b; }
+#splash .sp-tabs [data-sp-tab]:not([data-sp-tab="guest"]),
+#splash #sp-version, #lobby-chat, #lobby-friends, #pb-register { display: none; }
+#charselect .brand-name span {
+  color: #ffe7ae;
+  font-size: clamp(25px, 4vw, 54px);
+  background: none;
+  -webkit-text-fill-color: currentColor;
+  -webkit-text-stroke: 0;
+  text-shadow: 0 2px #795425, 0 4px 12px #071b21;
+}
+#charselect .brand-name b { background: #143834; color: #ffe5a6; }
+/* This offline edition has its own release notes and credits. */
+#news-btn { display: none; }
+.ro-window { border-color: #59796b; }
+.ro-window .ro-title,
+.stats-title { background-color: #27554c; }

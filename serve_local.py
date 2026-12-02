@@ -17,7 +17,7 @@ HOST = "127.0.0.1"
 DEFAULT_PORT = 8765
 GAME_ROOT = Path(__file__).resolve().parent / "ro-survivors-frontend-2026-12-02"
 HEALTH_PATH = "/__offline__/health"
-SERVER_ID = ("ro-survivors-offline-v1:" + sha256(str(GAME_ROOT).encode("utf-8")).hexdigest()).encode("ascii")
+SERVER_ID = ("mistlantern-offline-v1:" + sha256(str(GAME_ROOT).encode("utf-8")).hexdigest()).encode("ascii")
 CSP = (
     "default-src 'self'; "
     "connect-src 'self'; "
@@ -74,7 +74,7 @@ class OfflineHandler(SimpleHTTPRequestHandler):
         self.wfile.write(SERVER_ID)
 
     def log_request(self, code="-", size="-"):
-        if str(code).startswith(("4", "5")):
+        if 400 <= int(code) < 600:
             super().log_request(code, size)
 
 
@@ -91,7 +91,7 @@ def is_running_here(port):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="啟動 RO Survivors 本機單機版")
+    parser = argparse.ArgumentParser(description="啟動霧燈紀行單機版")
     parser.add_argument("--port", type=int, default=DEFAULT_PORT, help="本機連接埠，預設為 8765")
     parser.add_argument("--no-browser", action="store_true", help="只啟動伺服器")
     args = parser.parse_args()
